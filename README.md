@@ -15,7 +15,7 @@ He programado en prácticas en **Michelin** (trabajando con GitLab), he instalad
 |---|---|---|
 | [**DavidOS**](https://github.com/TurriAF/davidos) · [demo](https://davidaguilar.netlify.app) | Mi portfolio con forma de sistema operativo: gestor de ventanas, terminal y minijuegos hechos a mano | JavaScript, Vite, Canvas |
 | [**AulaCheck**](https://github.com/TurriAF/aulacheck) | Gestor de incidencias para centros educativos, nacido de mi trabajo instalando pantallas en colegios | Node.js, Express, SQLite |
-| [**Movie Search**](https://github.com/TurriAF/movie-search) · [demo](https://turriaf.github.io/movie-search/) | Buscador de películas con la API de TMDB, ficha de detalle y favoritos | JavaScript, API REST |
+| [**Butaca**](https://github.com/TurriAF/movie-search) · [demo](https://turriaf.github.io/movie-search/) | Buscador de películas: filtros, tráiler, reparto y dónde verla en España | JavaScript, Vite, API REST, Vitest |
 
 ## 💻 Tecnologías
 
