@@ -1,37 +1,43 @@
-# 💫 Sobre mi:
-Soy un desarrollador de software apasionado por la tecnología con formación en Desarrollo de Aplicaciones Web, habiendo finalizado el Grado Superior en esta especialidad, donde he adquirido conocimientos sólidos en tecnologías del desarrollo web como HTML, CSS, JavaScript, PHP, MySQL, Active Directory, así como en programación orientada a objetos con Java. gestión de bases de datos, despliegue de aplicaciones y desarrollo de interfaces.
+# Hola, soy David 👋
 
-Mi objetivo profesional es especializarme en el ámbito de la ciberseguridad, con un enfoque en el pentesting web. Actualmente me estoy preparando para la certificación eJPT (eLearnSecurity Junior Penetration Tester) y estoy formándome de una manera autodidacta practicando técnicas como SQL Injection, Cross-Site Scripting (XSS), Local File Inclusion, Pivoting, XML External Entity (XXE) y otras vulnerabilidades comunes en aplicaciones web.
+**Desarrollador web junior** en Almería (España) · Disponible para incorporación inmediata, presencial o en remoto.
 
-Me apasiona analizar el comportamiento de los sistemas, encontrar sus vulnerabilidades y entender cómo protegerlos
+Soy Técnico Superior en **Desarrollo de Aplicaciones Web (DAW)** y Técnico en **Sistemas Microinformáticos y Redes (SMR)**. Me gusta construir aplicaciones completas, de la interfaz a la base de datos, con código limpio y bien versionado. Mi base en sistemas me ayuda a entender cómo funciona una aplicación más allá del código: servidores, redes y despliegue.
 
+He programado en prácticas en **Michelin** (trabajando con GitLab), he instalado y configurado equipos en centros educativos con **Sumática** y he hecho unas prácticas **Erasmus+ en Italia**.
 
-## 🌐 Redes Sociales:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/david_agf_22) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/david-aguilar-fern%C3%A1ndez-52836b248/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:david34512@gmail.com) 
+[![Portfolio](https://img.shields.io/badge/Portfolio-DavidOS-8b5cf6?style=for-the-badge)](https://davidaguilar.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-aguilar-fern%C3%A1ndez-52836b248/)
 
-# 💻 Stack Dev:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
- ![XML](https://img.shields.io/badge/XML-%23e34c26.svg?style=for-the-badge&logo=xml&logoColor=white) ![Active Directory](https://img.shields.io/badge/Active%20Directory-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+## 🚀 Proyectos destacados
 
+| Proyecto | Qué es | Tecnologías |
+|---|---|---|
+| [**DavidOS**](https://github.com/TurriAF/davidos) · [demo](https://davidaguilar.netlify.app) | Mi portfolio con forma de sistema operativo: gestor de ventanas, terminal y minijuegos hechos a mano | JavaScript, Vite, Canvas |
+| [**AulaCheck**](https://github.com/TurriAF/aulacheck) | Gestor de incidencias para centros educativos, nacido de mi trabajo instalando pantallas en colegios | Node.js, Express, SQLite |
+| [**Movie Search**](https://github.com/TurriAF/movie-search) · [demo](https://turriaf.github.io/movie-search/) | Buscador de películas con la API de TMDB, ficha de detalle y favoritos | JavaScript, API REST |
 
+## 💻 Tecnologías
 
-# 📊 Github Estadísticas:
-![](https://github-readme-stats.vercel.app/api?username=TurriAF&theme=nord&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=TurriAF&theme=nord&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=TurriAF&theme=nord&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![XML](https://img.shields.io/badge/XML-005FAD?style=flat-square&logo=xml&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## 🏆 GitHub Trofeos
-![](https://github-profile-trophy.vercel.app/?username=TurriAF&theme=tokyonight&no-frame=false&no-bg=true&margin-w=4)
+**Sistemas:** Windows, redes, Active Directory y nociones de AWS (AWS Cloud Quest: Cloud Practitioner).
 
-### ⚔️ Puntuación CodeWars
-<img src="https://www.codewars.com/users/TurriAF/badges/large" alt="TurriAF Codewars Badge">
+## 🌱 Ahora mismo
 
-### 🎯 Rango HackTheBox
-<img src="https://www.hackthebox.com/badge/image/512759" alt="TurriAF HTB Badge">
+- Ampliando mi portfolio con proyectos full-stack en PHP + MySQL y en Java.
+- Practicando algoritmos en [Codewars](https://www.codewars.com/users/TurriAF) y seguridad web en HackTheBox, porque entender los fallos me ayuda a escribir código más seguro.
+- Idiomas: español nativo · inglés B1 (Cambridge PET).
 
-### ✍️ Frase aleatoria de un desarrollador
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+<img src="https://www.codewars.com/users/TurriAF/badges/large" alt="Insignia de Codewars de TurriAF">
 
 ---
-[![](https://visitcount.itsvg.in/api?id=TurriAF&icon=0&color=0)](https://visitcount.itsvg.in)
-
+📬 ¿Hablamos? Escríbeme desde el [formulario de contacto de mi portfolio](https://davidaguilar.netlify.app) o por [LinkedIn](https://www.linkedin.com/in/david-aguilar-fern%C3%A1ndez-52836b248/).
