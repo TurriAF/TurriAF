@@ -6,14 +6,15 @@ Soy Técnico Superior en **Desarrollo de Aplicaciones Web (DAW)** y Técnico en 
 
 He programado en prácticas en **Michelin** (trabajando con GitLab), he instalado y configurado equipos en centros educativos con **Sumática** y he hecho unas prácticas **Erasmus+ en Italia**.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-DavidOS-8b5cf6?style=for-the-badge)](https://davidaguilar.netlify.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Dev%20Quest-ff6a2b?style=for-the-badge)](https://davidaguilar.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-aguilar-fern%C3%A1ndez-52836b248/)
 
 ## 🚀 Proyectos destacados
 
 | Proyecto | Qué es | Tecnologías |
 |---|---|---|
-| [**DavidOS**](https://github.com/TurriAF/davidos) · [demo](https://davidaguilar.netlify.app) | Mi portfolio con forma de sistema operativo: gestor de ventanas, terminal y minijuegos hechos a mano | JavaScript, Vite, Canvas |
+| [**Dev Quest**](https://github.com/TurriAF/dev-quest) · [demo](https://davidaguilar.netlify.app) | Mi portfolio contado como un videojuego: niveles con pixel art dibujado en código, logros, minijuego y jefe final | JavaScript, Vite, Canvas, Web Audio |
+| [**DavidOS**](https://github.com/TurriAF/davidos) · [demo](https://davidos-portfolio.netlify.app) | Mi portfolio anterior: un sistema operativo propio en el navegador | JavaScript, Vite, Canvas |
 | [**AulaCheck**](https://github.com/TurriAF/aulacheck) | Gestor de incidencias para centros educativos, nacido de mi trabajo instalando pantallas en colegios | Node.js, Express, SQLite |
 | [**Butaca**](https://github.com/TurriAF/movie-search) · [demo](https://turriaf.github.io/movie-search/) | Buscador de películas: filtros, tráiler, reparto y dónde verla en España | JavaScript, Vite, API REST, Vitest |
 
